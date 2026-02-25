@@ -1,0 +1,981 @@
+mai tmhe pura code de rha tm hi usko Proper Folder Structure Banao 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alex Morgan – Full Stack Developer crafting performant, beautiful web experiences. Available for freelance and full-time roles.">
+  <meta name="keywords" content="Full Stack Developer, React, Node.js, Web Developer, Portfolio">
+  <meta name="author" content="Alex Morgan">
+  <meta property="og:title" content="Alex Morgan | Full Stack Developer">
+  <meta property="og:description" content="Building elegant, high-performance digital products.">
+  <meta property="og:type" content="website">
+  <title>Alex Morgan | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ====================================
+       NAVIGATION
+  ==================================== -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo">
+          <span class="nav-logo-dot"></span>
+          Alex<span style="color:var(--accent-primary)">Morgan</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <span class="nav-available">
+            <span class="nav-available-dot"></span>
+            Available for work
+          </span>
+          <a href="#contact" class="btn btn-primary" style="padding:10px 20px;font-size:0.82rem;">Hire Me</a>
+        </div>
+
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#skills" onclick="closeMobile()">Skills</a>
+    <a href="#projects" onclick="closeMobile()">Projects</a>
+    <a href="#experience" onclick="closeMobile()">Experience</a>
+    <a href="#testimonials" onclick="closeMobile()">Reviews</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- ====================================
+       HERO
+  ==================================== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <i class="fa-solid fa-circle-check"></i>
+            Open to new opportunities
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line-1">Crafting</span>
+            <span class="gradient-text">Digital</span>
+            <span class="line-1">Experiences</span>
+          </h1>
+
+          <div class="hero-typing-wrapper">
+            <span class="hero-typing-prefix">&gt;_</span>
+            <span id="typingText"></span>
+            <span class="typing-cursor"></span>
+          </div>
+
+          <p class="hero-desc">
+            Full Stack Developer with 6+ years building scalable web applications. I turn complex problems into elegant, user-centric solutions—from pixel-perfect frontends to robust, cloud-native backends.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-rocket"></i>
+              View My Work
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-regular fa-envelope"></i>
+              Get In Touch
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-number">6+</div>
+              <div class="stat-label">Years Exp</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">30+</div>
+              <div class="stat-label">Clients</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">99%</div>
+              <div class="stat-label">Satisfaction</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-container">
+            <div class="hero-profile-card">
+              <div class="profile-avatar">AM</div>
+              <div class="profile-name">Alex Morgan</div>
+              <div class="profile-role-tag">Full Stack Developer</div>
+              <div class="profile-stack">
+                <span class="stack-chip">React</span>
+                <span class="stack-chip">Node.js</span>
+                <span class="stack-chip">TypeScript</span>
+                <span class="stack-chip">AWS</span>
+                <span class="stack-chip">PostgreSQL</span>
+              </div>
+              <div class="profile-status">
+                <span class="nav-available-dot"></span>
+                Available for freelance
+              </div>
+            </div>
+
+            <div class="float-card float-card-1">
+              <div class="float-card-icon fc-icon-green"><i class="fa-solid fa-code-commit"></i></div>
+              <div class="float-card-info">
+                <span class="float-card-val">2,847 commits</span>
+                <span class="float-card-lbl">This Year</span>
+              </div>
+            </div>
+
+            <div class="float-card float-card-2">
+              <div class="float-card-icon fc-icon-blue"><i class="fa-solid fa-star"></i></div>
+              <div class="float-card-info">
+                <span class="float-card-val">4.9/5 Rating</span>
+                <span class="float-card-lbl">Client Avg</span>
+              </div>
+            </div>
+
+            <div class="float-card float-card-3">
+              <div class="float-card-icon fc-icon-purple"><i class="fa-solid fa-bolt"></i></div>
+              <div class="float-card-info">
+                <span class="float-card-val">98 Perf Score</span>
+                <span class="float-card-lbl">Lighthouse</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      Scroll
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ====================================
+       ABOUT
+  ==================================== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-image-wrapper reveal-left">
+          <div class="about-image-frame">
+            <div class="about-avatar-large">AM</div>
+          </div>
+          <div class="about-accent-line"></div>
+          <div class="about-accent-dot"></div>
+          <div class="exp-badge">
+            <div class="exp-badge-num">6+</div>
+            <div class="exp-badge-label">Years of Experience</div>
+          </div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Developer by <span>Passion,</span> Engineer by <span>Craft</span></h2>
+          <p>
+            Hey there! I'm Alex, a Full Stack Developer based in San Francisco. I specialize in building end-to-end web applications that balance technical excellence with delightful user experience.
+          </p>
+          <p>
+            My journey started with pure curiosity — taking apart websites to understand how they worked. That curiosity turned into a career where I've shipped products used by millions, led cross-functional teams, and consistently pushed the boundaries of what's possible on the web.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fa-solid fa-check"></i>
+              React & Next.js Expert
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-check"></i>
+              Node.js & REST APIs
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-check"></i>
+              AWS & Cloud Architecture
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-check"></i>
+              Performance Optimization
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-check"></i>
+              Team Leadership
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-check"></i>
+              Agile & CI/CD
+            </div>
+          </div>
+
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane"></i>
+              Let's Work Together
+            </a>
+            <a href="#" class="btn btn-secondary" onclick="return false;">
+              <i class="fa-solid fa-download"></i>
+              Download CV
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================
+       SKILLS
+  ==================================== -->
+  <section id="skills">
+    <div class="container">
+      <div class="skills-header reveal">
+        <span class="section-tag">Technical Stack</span>
+        <h2 class="section-title">Skills & <span>Technologies</span></h2>
+        <p style="color:var(--text-secondary);max-width:500px;margin:16px auto 0;font-size:0.95rem;">
+          Proficient across the full development lifecycle — from crafting pixel-perfect interfaces to architecting cloud infrastructure.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-category reveal delay-1">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon icon-cyan"><i class="fa-brands fa-react"></i></div>
+            <div class="skill-cat-title">Frontend Development</div>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">React / Next.js</span>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-cyan" data-width="95"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">TypeScript</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-cyan" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">CSS / Tailwind / Framer</span>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-cyan" data-width="92"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">Vue.js</span>
+                <span class="skill-percent">78%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-cyan" data-width="78"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal delay-2">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon icon-purple"><i class="fa-brands fa-node-js"></i></div>
+            <div class="skill-cat-title">Backend Development</div>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">Node.js / Express</span>
+                <span class="skill-percent">93%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-purple" data-width="93"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">Python / FastAPI</span>
+                <span class="skill-percent">82%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-purple" data-width="82"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">GraphQL</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-purple" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">PostgreSQL / MongoDB</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-purple" data-width="88"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal delay-3">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon icon-red"><i class="fa-brands fa-aws"></i></div>
+            <div class="skill-cat-title">Cloud & DevOps</div>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">AWS (EC2, S3, Lambda)</span>
+                <span class="skill-percent">87%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-red" data-width="87"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">Docker / Kubernetes</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-red" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">CI/CD (GitHub Actions)</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-red" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">Terraform / IaC</span>
+                <span class="skill-percent">72%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-red" data-width="72"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal delay-4">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon icon-gold"><i class="fa-solid fa-toolbox"></i></div>
+            <div class="skill-cat-title">Tools & Methods</div>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">Git / Version Control</span>
+                <span class="skill-percent">97%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-gold" data-width="97"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">Testing (Jest, Cypress)</span>
+                <span class="skill-percent">83%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-gold" data-width="83"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">Figma / UI Collaboration</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-gold" data-width="88"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-header">
+                <span class="skill-name">Agile / Scrum</span>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill fill-gold" data-width="92"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tech Strip -->
+      <div class="tech-strip reveal">
+        <div class="tech-strip-inner">
+          <div class="tech-item"><i class="fa-brands fa-react"></i> React</div>
+          <div class="tech-item"><i class="fa-brands fa-node-js"></i> Node.js</div>
+          <div class="tech-item"><i class="fa-brands fa-python"></i> Python</div>
+          <div class="tech-item"><i class="fa-brands fa-aws"></i> AWS</div>
+          <div class="tech-item"><i class="fa-brands fa-docker"></i> Docker</div>
+          <div class="tech-item"><i class="fa-brands fa-git-alt"></i> Git</div>
+          <div class="tech-item"><i class="fa-brands fa-figma"></i> Figma</div>
+          <div class="tech-item"><i class="fa-solid fa-database"></i> PostgreSQL</div>
+          <div class="tech-item"><i class="fa-solid fa-leaf"></i> MongoDB</div>
+          <div class="tech-item"><i class="fa-brands fa-js"></i> TypeScript</div>
+          <div class="tech-item"><i class="fa-solid fa-bolt"></i> GraphQL</div>
+          <div class="tech-item"><i class="fa-brands fa-vuejs"></i> Vue.js</div>
+          <!-- Duplicate for seamless loop -->
+          <div class="tech-item"><i class="fa-brands fa-react"></i> React</div>
+          <div class="tech-item"><i class="fa-brands fa-node-js"></i> Node.js</div>
+          <div class="tech-item"><i class="fa-brands fa-python"></i> Python</div>
+          <div class="tech-item"><i class="fa-brands fa-aws"></i> AWS</div>
+          <div class="tech-item"><i class="fa-brands fa-docker"></i> Docker</div>
+          <div class="tech-item"><i class="fa-brands fa-git-alt"></i> Git</div>
+          <div class="tech-item"><i class="fa-brands fa-figma"></i> Figma</div>
+          <div class="tech-item"><i class="fa-solid fa-database"></i> PostgreSQL</div>
+          <div class="tech-item"><i class="fa-solid fa-leaf"></i> MongoDB</div>
+          <div class="tech-item"><i class="fa-brands fa-js"></i> TypeScript</div>
+          <div class="tech-item"><i class="fa-solid fa-bolt"></i> GraphQL</div>
+          <div class="tech-item"><i class="fa-brands fa-vuejs"></i> Vue.js</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================
+       PROJECTS
+  ==================================== -->
+  <section id="projects">
+    <div class="container">
+      <div class="projects-header">
+        <div>
+          <span class="section-tag reveal">Featured Work</span>
+          <h2 class="section-title reveal">Selected <span>Projects</span></h2>
+        </div>
+        <div class="projects-filter reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card reveal delay-1" data-category="fullstack" data-project="0">
+          <div class="project-preview">
+            <div class="project-preview-bg preview-1">🏪</div>
+            <div class="project-overlay">
+              <button class="overlay-btn overlay-btn-primary" onclick="openModal(0)">View Details</button>
+              <button class="overlay-btn overlay-btn-secondary" onclick="event.stopPropagation()">
+                <i class="fa-brands fa-github"></i>
+              </button>
+            </div>
+            <div class="project-tag tag-full">Full Stack</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title">ShopNova E-Commerce</div>
+            <div class="project-desc">Multi-vendor marketplace with real-time inventory, payment processing, and analytics dashboard.</div>
+            <div class="project-tech">
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Stripe</span>
+              <span class="tech-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-2" data-category="fullstack" data-project="1">
+          <div class="project-preview">
+            <div class="project-preview-bg preview-2">🤖</div>
+            <div class="project-overlay">
+              <button class="overlay-btn overlay-btn-primary" onclick="openModal(1)">View Details</button>
+              <button class="overlay-btn overlay-btn-secondary" onclick="event.stopPropagation()">
+                <i class="fa-brands fa-github"></i>
+              </button>
+            </div>
+            <div class="project-tag tag-full">Full Stack</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title">AI Content Studio</div>
+            <div class="project-desc">GPT-powered content generation platform with team collaboration and brand voice training.</div>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">OpenAI</span>
+              <span class="tech-tag">Redis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-3" data-category="frontend" data-project="2">
+          <div class="project-preview">
+            <div class="project-preview-bg preview-3">📊</div>
+            <div class="project-overlay">
+              <button class="overlay-btn overlay-btn-primary" onclick="openModal(2)">View Details</button>
+              <button class="overlay-btn overlay-btn-secondary" onclick="event.stopPropagation()">
+                <i class="fa-brands fa-github"></i>
+              </button>
+            </div>
+            <div class="project-tag tag-frontend">Frontend</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title">FinTrack Dashboard</div>
+            <div class="project-desc">Real-time financial analytics dashboard with interactive charts, forecasting, and alerts.</div>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">D3.js</span>
+              <span class="tech-tag">TailwindCSS</span>
+              <span class="tech-tag">WebSockets</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-1" data-category="backend" data-project="3">
+          <div class="project-preview">
+            <div class="project-preview-bg preview-4">⚡</div>
+            <div class="project-overlay">
+              <button class="overlay-btn overlay-btn-primary" onclick="openModal(3)">View Details</button>
+              <button class="overlay-btn overlay-btn-secondary" onclick="event.stopPropagation()">
+                <i class="fa-brands fa-github"></i>
+              </button>
+            </div>
+            <div class="project-tag tag-backend">Backend</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title">SwiftAPI Gateway</div>
+            <div class="project-desc">High-performance API gateway with rate limiting, caching, and microservice orchestration.</div>
+            <div class="project-tech">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">Redis</span>
+              <span class="tech-tag">Nginx</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-2" data-category="fullstack" data-project="4">
+          <div class="project-preview">
+            <div class="project-preview-bg preview-5">🎓</div>
+            <div class="project-overlay">
+              <button class="overlay-btn overlay-btn-primary" onclick="openModal(4)">View Details</button>
+              <button class="overlay-btn overlay-btn-secondary" onclick="event.stopPropagation()">
+                <i class="fa-brands fa-github"></i>
+              </button>
+            </div>
+            <div class="project-tag tag-full">Full Stack</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title">EduFlow LMS</div>
+            <div class="project-desc">Learning management system with video streaming, quizzes, progress tracking, and certificates.</div>
+            <div class="project-tech">
+              <span class="tech-tag">Vue.js</span>
+              <span class="tech-tag">Laravel</span>
+              <span class="tech-tag">AWS S3</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-3" data-category="frontend" data-project="5">
+          <div class="project-preview">
+            <div class="project-preview-bg preview-6">🏥</div>
+            <div class="project-overlay">
+              <button class="overlay-btn overlay-btn-primary" onclick="openModal(5)">View Details</button>
+              <button class="overlay-btn overlay-btn-secondary" onclick="event.stopPropagation()">
+                <i class="fa-brands fa-github"></i>
+              </button>
+            </div>
+            <div class="project-tag tag-frontend">Frontend</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title">MediCare Portal</div>
+            <div class="project-desc">Patient portal with appointment booking, teleconsultation, and health record management.</div>
+            <div class="project-tech">
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">GraphQL</span>
+              <span class="tech-tag">Prisma</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal(event)">
+    <div class="modal" id="modal">
+      <div class="modal-header">
+        <div></div>
+        <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-preview" id="modalPreview"></div>
+      <div class="modal-body">
+        <div class="modal-title" id="modalTitle"></div>
+        <div class="modal-subtitle" id="modalSubtitle"></div>
+
+        <div class="modal-section-title">Overview</div>
+        <div class="modal-desc" id="modalDesc"></div>
+
+        <div class="modal-section-title">Tech Stack</div>
+        <div class="modal-tech" id="modalTech"></div>
+
+        <div class="modal-section-title">Key Features</div>
+        <ul class="modal-features" id="modalFeatures"></ul>
+
+        <div class="modal-actions">
+          <a href="#" class="btn btn-primary" onclick="return false;"><i class="fa-solid fa-eye"></i> Live Demo</a>
+          <a href="#" class="btn btn-secondary" onclick="return false;"><i class="fa-brands fa-github"></i> Source Code</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================
+       EXPERIENCE
+  ==================================== -->
+  <section id="experience">
+    <div class="container">
+      <div class="experience-header">
+        <span class="section-tag reveal">Career Path</span>
+        <h2 class="section-title reveal">Work <span>Experience</span></h2>
+        <p class="reveal" style="color:var(--text-secondary);max-width:500px;margin:16px auto 0;font-size:0.95rem;">
+          A track record of delivering high-impact engineering work at startups and enterprise organizations.
+        </p>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item reveal delay-1">
+          <div class="timeline-dot">🚀</div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <div class="timeline-role">Senior Full Stack Engineer</div>
+              <div class="timeline-period">2022 – Present</div>
+            </div>
+            <div class="timeline-company">TechNova Inc. · San Francisco, CA</div>
+            <div class="timeline-desc">
+              Lead development of microservices architecture serving 2M+ active users. Architected real-time collaboration features and reduced system latency by 60% through strategic caching and query optimization.
+            </div>
+            <div class="timeline-achievements">
+              <span class="achievement-chip">2M+ Users</span>
+              <span class="achievement-chip">60% Latency Reduction</span>
+              <span class="achievement-chip">Team Lead (8 devs)</span>
+              <span class="achievement-chip">AWS Migration</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal delay-2">
+          <div class="timeline-dot">💡</div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <div class="timeline-role">Full Stack Developer</div>
+              <div class="timeline-period">2020 – 2022</div>
+            </div>
+            <div class="timeline-company">Velocity Labs · Remote</div>
+            <div class="timeline-desc">
+              Built and maintained SaaS products for B2B clients across fintech and health-tech verticals. Introduced automated testing pipeline that cut regression bugs by 70%.
+            </div>
+            <div class="timeline-achievements">
+              <span class="achievement-chip">12 SaaS Products</span>
+              <span class="achievement-chip">70% Fewer Bugs</span>
+              <span class="achievement-chip">FinTech & HealthTech</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal delay-3">
+          <div class="timeline-dot">⚡</div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <div class="timeline-role">Frontend Engineer</div>
+              <div class="timeline-period">2018 – 2020</div>
+            </div>
+            <div class="timeline-company">PixelCraft Studio · New York, NY</div>
+            <div class="timeline-desc">
+              Developed high-performance consumer web applications with a focus on accessibility and cross-browser compatibility. Achieved 98/100 Lighthouse scores across product suite.
+            </div>
+            <div class="timeline-achievements">
+              <span class="achievement-chip">98/100 Lighthouse</span>
+              <span class="achievement-chip">WCAG 2.1 AA</span>
+              <span class="achievement-chip">15+ Products</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal delay-4" style="padding-bottom:0">
+          <div class="timeline-dot">🎓</div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <div class="timeline-role">B.S. Computer Science</div>
+              <div class="timeline-period">2014 – 2018</div>
+            </div>
+            <div class="timeline-company">University of California, Berkeley</div>
+            <div class="timeline-desc">
+              Graduated with honors. Specialized in distributed systems and human-computer interaction. Co-founded the web development club with 200+ members.
+            </div>
+            <div class="timeline-achievements">
+              <span class="achievement-chip">Honors Graduate</span>
+              <span class="achievement-chip">Dean's List</span>
+              <span class="achievement-chip">Club Co-founder</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================
+       TESTIMONIALS
+  ==================================== -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="testimonials-header">
+        <span class="section-tag reveal">Client Reviews</span>
+        <h2 class="section-title reveal">What People <span>Say</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card reveal delay-1">
+          <div class="testimonial-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <div class="testimonial-text">
+            "Alex delivered our entire e-commerce platform on time and significantly beyond expectations. The codebase is clean, the performance is exceptional, and the UX is exactly what our customers needed."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#00e5ff,#0099cc)">JR</div>
+            <div>
+              <div class="author-name">James Rodriguez</div>
+              <div class="author-title">CTO, ShopCore Inc.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal delay-2">
+          <div class="testimonial-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <div class="testimonial-text">
+            "Working with Alex was genuinely transformative for our startup. He rebuilt our backend infrastructure in 3 months, cutting our AWS bill by 40% while tripling our throughput. Remarkable engineer."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#7b5ea7,#b78cff)">SC</div>
+            <div>
+              <div class="author-name">Sarah Chen</div>
+              <div class="author-title">Founder, DataStream AI</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal delay-3">
+          <div class="testimonial-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <div class="testimonial-text">
+            "Alex has this rare ability to balance deep technical depth with clear communication. He integrated seamlessly into our product team and shipped features our users absolutely love."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,#ff6b6b,#ff9a8b)">MT</div>
+            <div>
+              <div class="author-name">Marcus Taylor</div>
+              <div class="author-title">VP Product, MedTech Group</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================
+       CONTACT
+  ==================================== -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner">
+
+        <div class="contact-info reveal-left">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Ready to <span>Build</span> Something Great?</h2>
+          <p>
+            Whether you're looking for a dedicated developer to join your team, or need a technical partner for your next big idea — let's have a conversation. I typically respond within 24 hours.
+          </p>
+
+          <div class="contact-methods">
+            <a href="mailto:alex@example.com" class="contact-method">
+              <div class="contact-method-icon"><i class="fa-regular fa-envelope"></i></div>
+              <div class="contact-method-details">
+                <span class="contact-method-label">Email</span>
+                <span class="contact-method-value">alex@example.com</span>
+              </div>
+              <i class="fa-solid fa-arrow-right" style="margin-left:auto;color:var(--text-muted);"></i>
+            </a>
+            <a href="#" class="contact-method" onclick="return false;">
+              <div class="contact-method-icon" style="background:rgba(123,94,167,0.15);color:#b78cff;"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="contact-method-details">
+                <span class="contact-method-label">LinkedIn</span>
+                <span class="contact-method-value">linkedin.com/in/alexmorgan</span>
+              </div>
+              <i class="fa-solid fa-arrow-right" style="margin-left:auto;color:var(--text-muted);"></i>
+            </a>
+            <a href="#" class="contact-method" onclick="return false;">
+              <div class="contact-method-icon" style="background:rgba(255,255,255,0.06);color:var(--text-primary);"><i class="fa-brands fa-github"></i></div>
+              <div class="contact-method-details">
+                <span class="contact-method-label">GitHub</span>
+                <span class="contact-method-value">github.com/alexmorgan</span>
+              </div>
+              <i class="fa-solid fa-arrow-right" style="margin-left:auto;color:var(--text-muted);"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form reveal-right">
+          <div class="form-title">Send a Message</div>
+
+          <div id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">First Name</label>
+                <input type="text" class="form-input" placeholder="John">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name</label>
+                <input type="text" class="form-input" placeholder="Doe">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-input" placeholder="john@company.com">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Project Type</label>
+              <select class="form-select">
+                <option value="">Select a project type...</option>
+                <option>Full Stack Web App</option>
+                <option>Frontend Development</option>
+                <option>Backend / API</option>
+                <option>Cloud Architecture</option>
+                <option>Consulting / Review</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea class="form-textarea" placeholder="Tell me about your project, timeline, and budget..."></textarea>
+            </div>
+
+            <button type="button" class="form-submit" onclick="handleSubmit()">
+              <i class="fa-solid fa-paper-plane"></i>
+              Send Message
+            </button>
+          </div>
+
+          <div class="form-success" id="formSuccess">
+            <div class="form-success-icon"><i class="fa-solid fa-check"></i></div>
+            <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-bottom:8px;">Message Sent!</div>
+            <div style="color:var(--text-secondary);font-size:0.9rem;">Thanks for reaching out. I'll get back to you within 24 hours.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================
+       FOOTER
+  ==================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#hero" class="footer-logo">
+          Alex<span style="color:var(--accent-primary)">Morgan</span>
+        </a>
+        <div class="footer-copy">
+          © 2024 Alex Morgan. Built with passion & precision.
+        </div>
+        <div class="footer-socials">
+          <a href="#" class="social-link" onclick="return false;"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-link" onclick="return false;"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" onclick="return false;"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-link" onclick="return false;"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ====================================
+       JAVASCRIPT
+  ==================================== -->
+ <script src="assets/js/script.js"></script>
+</body>
+</html>
